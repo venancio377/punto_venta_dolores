@@ -149,12 +149,6 @@ Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde co
 
 ![Fase 5 en verde](capturas/fases/fase_05_verde.png)
 
-### Ronda 6. ViewModel y pantalla
-
-**Código:** `lib/presentacion/caja_viewmodel.dart`, `lib/presentacion/pantalla_caja.dart`, `lib/main.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
 ### Suite completa en verde
 
 Al terminar todas las rondas corrí `flutter test` sobre el proyecto completo y pasaron todas las pruebas.
