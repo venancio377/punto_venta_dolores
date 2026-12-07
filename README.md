@@ -57,9 +57,11 @@ El archivo queda en `build\app\outputs\flutter-apk\app-release.apk`. Lo pasas al
 
 ## Capturas de la app funcionando
 
-_Captura pendiente: pantalla principal con el nombre del autor visible_
+Capturas tomadas en el celular con la app corriendo:
 
-_Captura pendiente: segunda pantalla o flujo principal_
+<img src="capturas/app/app_1.jpg" alt="Caja con la lista de productos" width="240">
+<img src="capturas/app/app_2.jpg" alt="Cobro con el cambio calculado" width="240">
+<img src="capturas/app/app_3.jpg" alt="Venta armada con el total" width="240">
 
 ## Pruebas con TDD, ronda por ronda
 
